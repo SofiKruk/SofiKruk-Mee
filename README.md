@@ -32,6 +32,23 @@
 
 I also took part in a Moscow hackathon on Telegram bot development.
 
+## 📜 Certificates
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="images/technovation-2026.png" alt="Technovation Girls 2026 certificate"><br><sub>Technovation Girls 2026</sub></td>
+    <td align="center" width="50%"><img src="images/ccp-ai-2026.png" alt="Chicas Programadoras 2026 certificate"><br><sub>Chicas Programadoras 2026</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="images/badge-development.png" alt="Development badge certificate"><br><sub>Development badge</sub></td>
+    <td align="center" width="50%"><img src="images/badge-app.png" alt="App badge certificate"><br><sub>App badge</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="images/hcgcc-2025.png" alt="Harvard Crimson Global Case Competition 2025 certificate"><br><sub>Harvard Crimson Global Case Competition 2025</sub></td>
+    <td align="center" width="50%"><img src="images/moonshot-2025.png" alt="Shape the Future Challenge 2025 certificate"><br><sub>Shape the Future Challenge 2025</sub></td>
+  </tr>
+</table>
+
 ## 🎓 Learning
 
 - IT class at the Lomonosov Lyceum

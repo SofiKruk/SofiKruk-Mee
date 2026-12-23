@@ -18,7 +18,8 @@
 - **Winner**, IT Marathon, Modeling and Prototyping track (Moscow, 2023)
 
 <p align="center">
-  <img src="images/diploma.png" width="360" alt="IT Marathon winner's diploma, in Russian">
+  <img src="<img width="1058" height="1487" alt="Диплом победителя IT-марафона (1)" src="https://github.com/user-attachments/assets/6124629f-3b47-45b0-aa64-c55654d72833" />
+" width="360" alt="IT Marathon winner's diploma, translated">
 </p>
 
 ## 🌍 Programs and competitions

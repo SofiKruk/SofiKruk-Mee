@@ -46,6 +46,15 @@
 
 I also took part in a Moscow hackathon on Telegram bot development.
 
+## 🗣️ Languages
+
+| Language | Level |
+|---|---|
+| Russian | Native |
+| Spanish | C1 |
+| English | B1+ |
+| Portuguese | A2 |
+
 ## 📜 Certificates
 
 <table>

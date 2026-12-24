@@ -13,6 +13,14 @@
 
 </div>
 
+## 🚀 Projects
+
+| Project | About | Tech |
+|---|---|---|
+| [**DoggyAires**](https://github.com/SofiKruk/DoggyAires) 🐾 | App for my dog boarding business (work in progress) | Swift, SwiftUI |
+| [**F.R.I.D.A.Y.**](https://github.com/SofiKruk/friday-assistant) 🎙️ | Voice assistant for macOS that remembers what you tell it | Python, Swift |
+| [**War of Cards**](https://github.com/SofiKruk/WarOfCards) 🃏 | Card game for iOS | Swift, SwiftUI |
+
 ## 🏆 Achievement
 
 - **Winner**, IT Marathon, Modeling and Prototyping track (Moscow, 2023)
